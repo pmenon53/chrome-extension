@@ -1,0 +1,7 @@
+I want to build a Chrome extension that replaces the new tab page with a personal productivity dashboard.
+1. Full screen wallpaper, upload my own image, greet me by name, show a live clock, and ask me "wha is your main focus today?" every morning. Keep the focusvisible all day and reset it the next day.
+2. Simple task list: add, mark done, delete.
+3. Focus Mode toggle: blocks instagram, Youtube, Linkdin, etc. SHows my focus instead of an error.
+4. Settings icon: change name, upload wallpaper, manage block list.
+
+Can you write a detailed PRD for this that i can hand off to an AI coding tool to build it? Break it into phases so it can be built by step

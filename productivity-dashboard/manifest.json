@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Personal Productivity Dashboard",
+  "version": "1.0.0",
+  "description": "Replaces the new tab page with a personal productivity dashboard featuring a clock, daily focus, task list, and focus mode site blocker.",
+  "permissions": ["storage", "tabs", "webNavigation", "unlimitedStorage"],
+  "host_permissions": ["<all_urls>"],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "assets/icon-16.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  }
+}
